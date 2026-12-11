@@ -1,0 +1,212 @@
+Username,FullName,Email,Folder,Permissions,AuthMethod,SSHPublicKey,SSHFingerprint,HomeFolder
+mlewis,Matthew Lewis,matthew.lewis@contoso.example,/Home/mlewis,Read;Write;Delete;List,Password,,,Y
+mlewis,Matthew Lewis,matthew.lewis@contoso.example,/Distribution/Legal/Outbound,Read;List,Password,,,
+jdavies,Joshua Davies,joshua.davies@contoso.example,/Home/jdavies,Read;Write;Delete;List,Password,,,Y
+jdavies,Joshua Davies,joshua.davies@contoso.example,/Distribution/Treasury/Outbound,Read;List,Password,,,
+gparker,George Parker,george.parker@contoso.example,/Home/gparker,Read;Write;Delete;List,Password,,,Y
+gparker,George Parker,george.parker@contoso.example,/Distribution/Operations/Outbound,Read;List;Notify,Password,,,
+gparker,George Parker,george.parker@contoso.example,/Distribution/Operations/Inbound,Read;List,Password,,,
+rroberts,Robert Roberts,robert.roberts@contoso.example,/Home/rroberts,Read;Write;Delete;List,Password,,,Y
+rroberts,Robert Roberts,robert.roberts@contoso.example,/Distribution/Legal/Outbound,Read;List,Password,,,
+mhughes,Michael Hughes,michael.hughes@contoso.example,/Home/mhughes,Read;Write;Delete;List,Password,,,Y
+mhughes,Michael Hughes,michael.hughes@contoso.example,/Distribution/Legal/Outbound,Read;Write;List,Password,,,
+lthompson,Lisa Thompson,lisa.thompson@contoso.example,/Home/lthompson,Read;Write;Delete;List,Password,,,Y
+lthompson,Lisa Thompson,lisa.thompson@contoso.example,/Distribution/Operations/Outbound,Read;Write;List,Password,,,
+lthompson,Lisa Thompson,lisa.thompson@contoso.example,/Distribution/Operations/Inbound,Read;Write;Delete;List,Password,,,
+rwilliams,Ronald Williams,ronald.williams@contoso.example,/Home/rwilliams,Read;Write;Delete;List,Password,,,Y
+rwilliams,Ronald Williams,ronald.williams@contoso.example,/Distribution/Payroll/Outbound,Read;List;Notify,Password,,,
+wharrison,William Harrison,william.harrison@contoso.example,/Home/wharrison,Read;Write;Delete;List,Password,,,Y
+wharrison,William Harrison,william.harrison@contoso.example,/Distribution/Treasury/Outbound,Read;Write;List,Password,,,
+gcarter,George Carter,george.carter@contoso.example,/Home/gcarter,Read;Write;Delete;List,Password,,,Y
+gcarter,George Carter,george.carter@contoso.example,/Distribution/Procurement/Outbound,Read;List;Notify,Password,,,
+proberts,Patricia Roberts,patricia.roberts@contoso.example,/Home/proberts,Read;Write;Delete;List,Password,,,Y
+proberts,Patricia Roberts,patricia.roberts@contoso.example,/Distribution/Finance/Outbound,Read;Write;List,Password,,,
+jwhite,John White,john.white@contoso.example,/Home/jwhite,Read;Write;Delete;List,Password,,,Y
+jwhite,John White,john.white@contoso.example,/Distribution/Operations/Outbound,Read;List,Password,,,
+bharrison,Betty Harrison,betty.harrison@contoso.example,/Home/bharrison,Read;Write;Delete;List,Password,,,Y
+bharrison,Betty Harrison,betty.harrison@contoso.example,/Distribution/Payroll/Outbound,Read;Write;List,Password,,,
+bharrison,Betty Harrison,betty.harrison@contoso.example,/Distribution/Payroll/Inbound,Read;Write;Delete;List,Password,,,
+cmoore,Carol Moore,carol.moore@contoso.example,/Home/cmoore,Read;Write;Delete;List,Password,,,Y
+cmoore,Carol Moore,carol.moore@contoso.example,/Distribution/Treasury/Outbound,Read;Write;List,Password,,,
+cmoore,Carol Moore,carol.moore@contoso.example,/Distribution/Treasury/Inbound,Read;List,Password,,,
+ayoung,Andrew Young,andrew.young@contoso.example,/Home/ayoung,Read;Write;Delete;List,Password,,,Y
+ayoung,Andrew Young,andrew.young@contoso.example,/Distribution/HR/Outbound,Read;List,Password,,,
+ethompson,Elizabeth Thompson,elizabeth.thompson@contoso.example,/Home/ethompson,Read;Write;Delete;List,Password,,,Y
+ethompson,Elizabeth Thompson,elizabeth.thompson@contoso.example,/Distribution/Treasury/Outbound,Read;List;Notify,Password,,,
+ethompson,Elizabeth Thompson,elizabeth.thompson@contoso.example,/Distribution/Treasury/Inbound,Read;Write;Delete;List,Password,,,
+dhall,Donna Hall,donna.hall@contoso.example,/Home/dhall,Read;Write;Delete;List,Password,,,Y
+dhall,Donna Hall,donna.hall@contoso.example,/Distribution/Finance/Outbound,Read;List;Notify,Password,,,
+dturner,Deborah Turner,deborah.turner@contoso.example,/Home/dturner,Read;Write;Delete;List,Password,,,Y
+dturner,Deborah Turner,deborah.turner@contoso.example,/Distribution/Legal/Outbound,Read;List;Notify,Password,,,
+jhall,James Hall,james.hall@contoso.example,/Home/jhall,Read;Write;Delete;List,Password,,,Y
+jhall,James Hall,james.hall@contoso.example,/Distribution/Payroll/Outbound,Read;List;Notify,Password,,,
+gclarke,George Clarke,george.clarke@contoso.example,/Home/gclarke,Read;Write;Delete;List,Password,,,Y
+gclarke,George Clarke,george.clarke@contoso.example,/Distribution/Procurement/Outbound,Read;List,Password,,,
+wturner,William Turner,william.turner@contoso.example,/Home/wturner,Read;Write;Delete;List,Password,,,Y
+wturner,William Turner,william.turner@contoso.example,/Distribution/Finance/Outbound,Read;List;Notify,Password,,,
+mdavies,Mary Davies,mary.davies@contoso.example,/Home/mdavies,Read;Write;Delete;List,Password,,,Y
+mdavies,Mary Davies,mary.davies@contoso.example,/Distribution/Operations/Outbound,Read;Write;List,Password,,,
+mdavies,Mary Davies,mary.davies@contoso.example,/Distribution/Operations/Inbound,Read;List,Password,,,
+kwilson,Kevin Wilson,kevin.wilson@contoso.example,/Home/kwilson,Read;Write;Delete;List,Password,,,Y
+kwilson,Kevin Wilson,kevin.wilson@contoso.example,/Distribution/HR/Outbound,Read;List;Notify,Password,,,
+jturner,John Turner,john.turner@contoso.example,/Home/jturner,Read;Write;Delete;List,Password,,,Y
+jturner,John Turner,john.turner@contoso.example,/Distribution/Payroll/Outbound,Read;List,Password,,,
+mthompson,Michelle Thompson,michelle.thompson@contoso.example,/Home/mthompson,Read;Write;Delete;List,Password,,,Y
+mthompson,Michelle Thompson,michelle.thompson@contoso.example,/Distribution/Legal/Outbound,Read;List;Notify,Password,,,
+swhite,Sandra White,sandra.white@contoso.example,/Home/swhite,Read;Write;Delete;List,Password,,,Y
+swhite,Sandra White,sandra.white@contoso.example,/Distribution/Procurement/Outbound,Read;List;Notify,Password,,,
+ejames,Edward James,edward.james@contoso.example,/Home/ejames,Read;Write;Delete;List,Password,,,Y
+ejames,Edward James,edward.james@contoso.example,/Distribution/Compliance/Outbound,Read;List;Notify,Password,,,
+jroberts,Jessica Roberts,jessica.roberts@contoso.example,/Home/jroberts,Read;Write;Delete;List,Password,,,Y
+jroberts,Jessica Roberts,jessica.roberts@contoso.example,/Distribution/HR/Outbound,Read;Write;List,Password,,,
+jroberts,Jessica Roberts,jessica.roberts@contoso.example,/Distribution/HR/Inbound,Read;List,Password,,,
+croberts,Carol Roberts,carol.roberts@contoso.example,/Home/croberts,Read;Write;Delete;List,Password,,,Y
+croberts,Carol Roberts,carol.roberts@contoso.example,/Distribution/Finance/Outbound,Read;List,Password,,,
+jtaylor,John Taylor,john.taylor@contoso.example,/Home/jtaylor,Read;Write;Delete;List,Password,,,Y
+jtaylor,John Taylor,john.taylor@contoso.example,/Distribution/Operations/Outbound,Read;List,Password,,,
+syoung,Sarah Young,sarah.young@contoso.example,/Home/syoung,Read;Write;Delete;List,Password,,,Y
+syoung,Sarah Young,sarah.young@contoso.example,/Distribution/Procurement/Outbound,Read;List;Notify,Password,,,
+syoung,Sarah Young,sarah.young@contoso.example,/Distribution/Procurement/Inbound,Read;Write;Delete;List,Password,,,
+jscott,Jessica Scott,jessica.scott@contoso.example,/Home/jscott,Read;Write;Delete;List,Password,,,Y
+jscott,Jessica Scott,jessica.scott@contoso.example,/Distribution/Treasury/Outbound,Read;List,Password,,,
+jscott,Jessica Scott,jessica.scott@contoso.example,/Distribution/Treasury/Inbound,Read;Write;Delete;List,Password,,,
+mmoore,Matthew Moore,matthew.moore@contoso.example,/Home/mmoore,Read;Write;Delete;List,Password,,,Y
+mmoore,Matthew Moore,matthew.moore@contoso.example,/Distribution/Treasury/Outbound,Read;Write;List,Password,,,
+pjohnson,Patricia Johnson,patricia.johnson@contoso.example,/Home/pjohnson,Read;Write;Delete;List,Password,,,Y
+pjohnson,Patricia Johnson,patricia.johnson@contoso.example,/Distribution/Finance/Outbound,Read;Write;List,Password,,,
+mgreen,Michael Green,michael.green@contoso.example,/Home/mgreen,Read;Write;Delete;List,Password,,,Y
+mgreen,Michael Green,michael.green@contoso.example,/Distribution/Procurement/Outbound,Read;List,Password,,,
+dmoore,David Moore,david.moore@contoso.example,/Home/dmoore,Read;Write;Delete;List,Password,,,Y
+dmoore,David Moore,david.moore@contoso.example,/Distribution/Payroll/Outbound,Read;Write;List,Password,,,
+jclark,John Clark,john.clark@contoso.example,/Home/jclark,Read;Write;Delete;List,Password,,,Y
+jclark,John Clark,john.clark@contoso.example,/Distribution/HR/Outbound,Read;List,Password,,,
+jsmith,Joshua Smith,joshua.smith@contoso.example,/Home/jsmith,Read;Write;Delete;List,Password,,,Y
+jsmith,Joshua Smith,joshua.smith@contoso.example,/Distribution/HR/Outbound,Read;List,Password,,,
+jsmith,Joshua Smith,joshua.smith@contoso.example,/Distribution/HR/Inbound,Read;Write;Delete;List,Password,,,
+pwhite,Paul White,paul.white@contoso.example,/Home/pwhite,Read;Write;Delete;List,Password,,,Y
+pwhite,Paul White,paul.white@contoso.example,/Distribution/Treasury/Outbound,Read;List,Password,,,
+pwhite,Paul White,paul.white@contoso.example,/Distribution/Treasury/Inbound,Read;List,Password,,,
+ahall,Anthony Hall,anthony.hall@contoso.example,/Home/ahall,Read;Write;Delete;List,Password,,,Y
+ahall,Anthony Hall,anthony.hall@contoso.example,/Distribution/Compliance/Outbound,Read;Write;List,Password,,,
+myoung,Michelle Young,michelle.young@contoso.example,/Home/myoung,Read;Write;Delete;List,Password,,,Y
+myoung,Michelle Young,michelle.young@contoso.example,/Distribution/Payroll/Outbound,Read;List,Password,,,
+myoung,Michelle Young,michelle.young@contoso.example,/Distribution/Payroll/Inbound,Read;List,Password,,,
+cturner,Carol Turner,carol.turner@contoso.example,/Home/cturner,Read;Write;Delete;List,Password,,,Y
+cturner,Carol Turner,carol.turner@contoso.example,/Distribution/Finance/Outbound,Read;List;Notify,Password,,,
+pmitchell,Patricia Mitchell,patricia.mitchell@contoso.example,/Home/pmitchell,Read;Write;Delete;List,Password,,,Y
+pmitchell,Patricia Mitchell,patricia.mitchell@contoso.example,/Distribution/Compliance/Outbound,Read;List;Notify,Password,,,
+dthompson,Donna Thompson,donna.thompson@contoso.example,/Home/dthompson,Read;Write;Delete;List,Password,,,Y
+dthompson,Donna Thompson,donna.thompson@contoso.example,/Distribution/Finance/Outbound,Read;List;Notify,Password,,,
+dthompson,Donna Thompson,donna.thompson@contoso.example,/Distribution/Finance/Inbound,Read;List,Password,,,
+jcooper,John Cooper,john.cooper@contoso.example,/Home/jcooper,Read;Write;Delete;List,Password,,,Y
+jcooper,John Cooper,john.cooper@contoso.example,/Distribution/HR/Outbound,Read;List;Notify,Password,,,
+bdavies,Betty Davies,betty.davies@contoso.example,/Home/bdavies,Read;Write;Delete;List,Password,,,Y
+bdavies,Betty Davies,betty.davies@contoso.example,/Distribution/Procurement/Outbound,Read;List;Notify,Password,,,
+tyrell.transfer,Tyrell Ltd,it@tyrell.example,/Partners/Tyrell/Inbound,Read;Write;List,SSH Key,,4e:a2:7d:49:76:46:fd:c2:55:53:c2:4b:6b:01:05:cc,Y
+tyrell.transfer,Tyrell Ltd,it@tyrell.example,/Partners/Tyrell/Outbound,Download;List;Delete,SSH Key,,4e:a2:7d:49:76:46:fd:c2:55:53:c2:4b:6b:01:05:cc,
+umbrella.sftp,Umbrella Ltd,it@umbrella.example,/Partners/Umbrella/Inbound,Upload;List,SSH Key,,b7:bc:e6:e3:5d:4d:4d:2d:a5:06:92:f0:12:a6:fd:74,Y
+umbrella.sftp,Umbrella Ltd,it@umbrella.example,/Partners/Umbrella/Outbound,Read;List,SSH Key,,b7:bc:e6:e3:5d:4d:4d:2d:a5:06:92:f0:12:a6:fd:74,
+hooli.ftp,Hooli Ltd,it@hooli.example,/Partners/Hooli/Inbound,Write;List,SSH Key,,c0:32:4b:b1:ae:54:83:4a:29:e7:7b:11:4a:50:8e:34,Y
+hooli.ftp,Hooli Ltd,it@hooli.example,/Partners/Hooli/Outbound,Read;List,SSH Key,,c0:32:4b:b1:ae:54:83:4a:29:e7:7b:11:4a:50:8e:34,
+gekko.transfer,Gekko Ltd,it@gekko.example,/Partners/Gekko/Inbound,Write;List,SSH Key,,de:fe:a8:59:6a:b5:e5:cc:f2:3a:ba:59:fc:7d:42:d8,Y
+gekko.transfer,Gekko Ltd,it@gekko.example,/Partners/Gekko/Outbound,Download;List;Delete,SSH Key,,de:fe:a8:59:6a:b5:e5:cc:f2:3a:ba:59:fc:7d:42:d8,
+gekko.transfer,Gekko Ltd,it@gekko.example,/Partners/Gekko/Archive,Read;List,SSH Key,,de:fe:a8:59:6a:b5:e5:cc:f2:3a:ba:59:fc:7d:42:d8,
+bluth.ftp,Bluth Ltd,it@bluth.example,/Partners/Bluth/Inbound,Upload;List,SSH Key,,SHA256:Z6VsUKYkjFfJOypTXr7NlnlLQem90zgfylfOX8WNjgI,Y
+bluth.ftp,Bluth Ltd,it@bluth.example,/Partners/Bluth/Outbound,Download;List;Delete,SSH Key,,SHA256:Z6VsUKYkjFfJOypTXr7NlnlLQem90zgfylfOX8WNjgI,
+bluth.ftp,Bluth Ltd,it@bluth.example,/Partners/Bluth/Archive,Read;List,SSH Key,,SHA256:Z6VsUKYkjFfJOypTXr7NlnlLQem90zgfylfOX8WNjgI,
+sterling.transfer,Sterling Ltd,it@sterling.example,/Partners/Sterling/Inbound,Read;Write;List,SSH Key,,SHA256:YQ0Tq6VWc83wA+DDpu3SuTqesgfvVBonuvGLH0TRS0I,Y
+sterling.transfer,Sterling Ltd,it@sterling.example,/Partners/Sterling/Outbound,Read;List,SSH Key,,SHA256:YQ0Tq6VWc83wA+DDpu3SuTqesgfvVBonuvGLH0TRS0I,
+zorg.transfer,Zorg Ltd,it@zorg.example,/Partners/Zorg/Inbound,Write;List,SSH Key,,SHA256:EMvtwHmOBNIs6cREv5MrKdOzGvoOmXw7tj3lzQ9F75s,Y
+zorg.transfer,Zorg Ltd,it@zorg.example,/Partners/Zorg/Outbound,Read;List,SSH Key,,SHA256:EMvtwHmOBNIs6cREv5MrKdOzGvoOmXw7tj3lzQ9F75s,
+vandelay.batch,Vandelay Ltd,it@vandelay.example,/Partners/Vandelay/Inbound,Read;Write;List,SSH Key,,40:d9:29:e3:0f:07:44:c8:13:a4:28:10:76:66:03:c5,Y
+vandelay.batch,Vandelay Ltd,it@vandelay.example,/Partners/Vandelay/Outbound,Read;List,SSH Key,,40:d9:29:e3:0f:07:44:c8:13:a4:28:10:76:66:03:c5,
+stark.sftp,Stark Ltd,it@stark.example,/Partners/Stark/Inbound,Upload;List,SSH Key,,8c:c6:9b:02:37:96:fc:8b:c9:fe:96:01:3c:78:7b:5a,Y
+stark.sftp,Stark Ltd,it@stark.example,/Partners/Stark/Outbound,Read;List,SSH Key,,8c:c6:9b:02:37:96:fc:8b:c9:fe:96:01:3c:78:7b:5a,
+stark.sftp,Stark Ltd,it@stark.example,/Partners/Stark/Archive,Read;List,SSH Key,,8c:c6:9b:02:37:96:fc:8b:c9:fe:96:01:3c:78:7b:5a,
+weyland.edi,Weyland Ltd,it@weyland.example,/Partners/Weyland/Inbound,Upload;List,SSH Key,,ce:ae:ed:de:d3:de:c5:76:a7:89:24:9b:3f:cb:eb:a9,Y
+weyland.edi,Weyland Ltd,it@weyland.example,/Partners/Weyland/Outbound,Read;List,SSH Key,,ce:ae:ed:de:d3:de:c5:76:a7:89:24:9b:3f:cb:eb:a9,
+duff.ftp,Duff Ltd,it@duff.example,/Partners/Duff/Inbound,Read;Write;List,SSH Key,,SHA256:FRdkREiMRX64/xEOlxKah5QXXvTUE12NevLZa+uBNJ4,Y
+duff.ftp,Duff Ltd,it@duff.example,/Partners/Duff/Outbound,Download;List;Delete,SSH Key,,SHA256:FRdkREiMRX64/xEOlxKah5QXXvTUE12NevLZa+uBNJ4,
+lospollos.batch,Los Pollos Ltd,it@lospollos.example,/Partners/Los Pollos/Inbound,Read;Write;List,SSH Key,,SHA256:LD0VLOu0BHny8Go+DDdCe5fJHNCqsEQsFlH2ccE9v1c,Y
+lospollos.batch,Los Pollos Ltd,it@lospollos.example,/Partners/Los Pollos/Outbound,Read;List,SSH Key,,SHA256:LD0VLOu0BHny8Go+DDdCe5fJHNCqsEQsFlH2ccE9v1c,
+prestige.ftp,Prestige Ltd,it@prestige.example,/Partners/Prestige/Inbound,Write;List,SSH Key,,f7:d5:64:5d:09:5d:c8:ae:43:b2:39:49:f1:5b:b5:d6,Y
+prestige.ftp,Prestige Ltd,it@prestige.example,/Partners/Prestige/Outbound,Download;List;Delete,SSH Key,,f7:d5:64:5d:09:5d:c8:ae:43:b2:39:49:f1:5b:b5:d6,
+virtucon.batch,Virtucon Ltd,it@virtucon.example,/Partners/Virtucon/Inbound,Write;List,SSH Key,,e0:ab:ee:7f:8e:1f:ed:42:0e:ca:a1:7e:d3:c0:9b:af,Y
+virtucon.batch,Virtucon Ltd,it@virtucon.example,/Partners/Virtucon/Outbound,Read;List,SSH Key,,e0:ab:ee:7f:8e:1f:ed:42:0e:ca:a1:7e:d3:c0:9b:af,
+massive.transfer,Massive Ltd,it@massive.example,/Partners/Massive/Inbound,Read;Write;List,SSH Key,,SHA256:JZoc+5vZt2+eP0rQXKgS1tBMbi1t+Yp/s6IcMaJpz8o,Y
+massive.transfer,Massive Ltd,it@massive.example,/Partners/Massive/Outbound,Read;List,SSH Key,,SHA256:JZoc+5vZt2+eP0rQXKgS1tBMbi1t+Yp/s6IcMaJpz8o,
+spacely.sftp,Spacely Ltd,it@spacely.example,/Partners/Spacely/Inbound,Write;List,SSH Key,,SHA256:npcGU1mKsA6woJRHEXALzABjXxV0foAeKkgZfkwHR/Y,Y
+spacely.sftp,Spacely Ltd,it@spacely.example,/Partners/Spacely/Outbound,Download;List;Delete,SSH Key,,SHA256:npcGU1mKsA6woJRHEXALzABjXxV0foAeKkgZfkwHR/Y,
+spacely.sftp,Spacely Ltd,it@spacely.example,/Partners/Spacely/Archive,Read;List,SSH Key,,SHA256:npcGU1mKsA6woJRHEXALzABjXxV0foAeKkgZfkwHR/Y,
+cogswell.ftp,Cogswell Ltd,it@cogswell.example,/Partners/Cogswell/Inbound,Read;Write;List,SSH Key,,SHA256:7/akDujUJliVX5uD3LXPGH+BVQOI66ElSI/DR0Zkfi8,Y
+cogswell.ftp,Cogswell Ltd,it@cogswell.example,/Partners/Cogswell/Outbound,Read;List,SSH Key,,SHA256:7/akDujUJliVX5uD3LXPGH+BVQOI66ElSI/DR0Zkfi8,
+dunder.batch,Dunder Ltd,it@dunder.example,/Partners/Dunder/Inbound,Upload;List,SSH Key,,SHA256:FL2mz/XXI4YFZ7FQd6CU5yjFCXZMh7lcdf0dje2rgog,Y
+dunder.batch,Dunder Ltd,it@dunder.example,/Partners/Dunder/Outbound,Read;List,SSH Key,,SHA256:FL2mz/XXI4YFZ7FQd6CU5yjFCXZMh7lcdf0dje2rgog,
+dunder.batch,Dunder Ltd,it@dunder.example,/Partners/Dunder/Archive,Read;List,SSH Key,,SHA256:FL2mz/XXI4YFZ7FQd6CU5yjFCXZMh7lcdf0dje2rgog,
+oceanic.edi,Oceanic Ltd,it@oceanic.example,/Partners/Oceanic/Inbound,Write;List,SSH Key,,50:4f:01:1f:03:3e:b9:e2:38:84:a6:df:06:48:75:db,Y
+oceanic.edi,Oceanic Ltd,it@oceanic.example,/Partners/Oceanic/Outbound,Read;List,SSH Key,,50:4f:01:1f:03:3e:b9:e2:38:84:a6:df:06:48:75:db,
+oceanic.edi,Oceanic Ltd,it@oceanic.example,/Partners/Oceanic/Archive,Read;List,SSH Key,,50:4f:01:1f:03:3e:b9:e2:38:84:a6:df:06:48:75:db,
+krusty.sftp,Krusty Ltd,it@krusty.example,/Partners/Krusty/Inbound,Write;List,SSH Key,,43:96:4e:77:71:39:2e:b3:ed:1f:d1:36:57:55:e5:8c,Y
+krusty.sftp,Krusty Ltd,it@krusty.example,/Partners/Krusty/Outbound,Download;List;Delete,SSH Key,,43:96:4e:77:71:39:2e:b3:ed:1f:d1:36:57:55:e5:8c,
+blackmesa.transfer,Black Mesa Ltd,it@blackmesa.example,/Partners/Black Mesa/Inbound,Read;Write;List,SSH Key,ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCGGjIAUK1t03zVb6ynZNYWe2/bxdn3NCIi5ZNHtEKuFCaiBSGFot3/RJfRABsBbzuhivRt1A7jHoS4OMc1lQfOZINCpdaYDw9X61bLh4aMOPMq1QJVb1sy+fOAtkGHnrRJkZO3Kk22mkqVyP6Hoe43dWdVYvyKZVkrXnrrnQyQ/Gm8nXXMMuODzpZ3nsrVefXDta2+m1Z1fg4ULAGvKsH99AWn9iLfC3p4IgqtIVf3xVQ4JxDKFJ9RJBRWFropHqSKw6lSe8p1vYqYvYrYA9G6tqJbgjdcXDUHqNFFF+FQQXkCFrx+eD/fxHEcqjokFpqj9gtUE4nr+2yB9vZqXuNN blackmesa-key,,Y
+blackmesa.transfer,Black Mesa Ltd,it@blackmesa.example,/Partners/Black Mesa/Outbound,Download;List;Delete,SSH Key,ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCGGjIAUK1t03zVb6ynZNYWe2/bxdn3NCIi5ZNHtEKuFCaiBSGFot3/RJfRABsBbzuhivRt1A7jHoS4OMc1lQfOZINCpdaYDw9X61bLh4aMOPMq1QJVb1sy+fOAtkGHnrRJkZO3Kk22mkqVyP6Hoe43dWdVYvyKZVkrXnrrnQyQ/Gm8nXXMMuODzpZ3nsrVefXDta2+m1Z1fg4ULAGvKsH99AWn9iLfC3p4IgqtIVf3xVQ4JxDKFJ9RJBRWFropHqSKw6lSe8p1vYqYvYrYA9G6tqJbgjdcXDUHqNFFF+FQQXkCFrx+eD/fxHEcqjokFpqj9gtUE4nr+2yB9vZqXuNN blackmesa-key,,
+ollivander.batch,Ollivander Ltd,it@ollivander.example,/Partners/Ollivander/Inbound,Write;List,SSH Key,ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCvL91lpwXydGdce9JxqQX6AEN5GqaC3t3NtxacVHo33LZ6/IvU1v/REYY+Ao+ujJsBs+JPi4S8iCmM0lwLJPBQIBYXPoZAN/o9nwWEfykPGXiLzmYQWY+8odvfjNB6wJJmlxat2FrTbCxLTzuknhofT1kqGftJWrQ7RBEIVQkGFJB+/v8xNi7XXgz2t6r6IlpqPI2KiLndijeEe7Sj9v8dMmwFONHRrRgpKbSvaXo4joy/0IaPZXJlMD9Xf6Esd99u64Gwm8hsifxJQhgOR743JpS12F0dRSt4YO5qL38ybpFcJuEWamWWt6JRReBbs0NSIG1RkOpI0oBZY4jFmM0Z ollivander-key,,Y
+ollivander.batch,Ollivander Ltd,it@ollivander.example,/Partners/Ollivander/Outbound,Download;List;Delete,SSH Key,ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCvL91lpwXydGdce9JxqQX6AEN5GqaC3t3NtxacVHo33LZ6/IvU1v/REYY+Ao+ujJsBs+JPi4S8iCmM0lwLJPBQIBYXPoZAN/o9nwWEfykPGXiLzmYQWY+8odvfjNB6wJJmlxat2FrTbCxLTzuknhofT1kqGftJWrQ7RBEIVQkGFJB+/v8xNi7XXgz2t6r6IlpqPI2KiLndijeEe7Sj9v8dMmwFONHRrRgpKbSvaXo4joy/0IaPZXJlMD9Xf6Esd99u64Gwm8hsifxJQhgOR743JpS12F0dRSt4YO5qL38ybpFcJuEWamWWt6JRReBbs0NSIG1RkOpI0oBZY4jFmM0Z ollivander-key,,
+ollivander.batch,Ollivander Ltd,it@ollivander.example,/Partners/Ollivander/Archive,Read;List,SSH Key,ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCvL91lpwXydGdce9JxqQX6AEN5GqaC3t3NtxacVHo33LZ6/IvU1v/REYY+Ao+ujJsBs+JPi4S8iCmM0lwLJPBQIBYXPoZAN/o9nwWEfykPGXiLzmYQWY+8odvfjNB6wJJmlxat2FrTbCxLTzuknhofT1kqGftJWrQ7RBEIVQkGFJB+/v8xNi7XXgz2t6r6IlpqPI2KiLndijeEe7Sj9v8dMmwFONHRrRgpKbSvaXo4joy/0IaPZXJlMD9Xf6Esd99u64Gwm8hsifxJQhgOR743JpS12F0dRSt4YO5qL38ybpFcJuEWamWWt6JRReBbs0NSIG1RkOpI0oBZY4jFmM0Z ollivander-key,,
+oscorp.transfer,Oscorp Ltd,it@oscorp.example,/Partners/Oscorp/Inbound,Upload;List,SSH Key,ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDO6YvA7jCrG3+NZin1j/cTGePdqWaprWb7GQiHtYiVY0kI9bdEODHFEM+bk9NsYJgIXBZ7Uxy+w163Veljpp3IZrcVJ5VuYpwnwH122Q3UmU3IbGdl+kmHGnH8A9HKaJu0vOqnCA2lm4eWfOalFF5usBKrmqYI+8LPDo5eFfkLV4WN25uCYBQ+F6FwnVuDO3PClDbiDs9oll8NFeMPtv2m+PcJ6qq0XCA0PR+BwU4FQ8nk5a5PmJlnndWwFQydKbDaLLkC+GpEn/1JS2IoaMY7wTalYjwAIiEPcEYybVSFtKruSjyvB2/TvA//+ebVDuyijZVwBAG544TXJS2OiS19 oscorp-key,,Y
+oscorp.transfer,Oscorp Ltd,it@oscorp.example,/Partners/Oscorp/Outbound,Download;List;Delete,SSH Key,ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDO6YvA7jCrG3+NZin1j/cTGePdqWaprWb7GQiHtYiVY0kI9bdEODHFEM+bk9NsYJgIXBZ7Uxy+w163Veljpp3IZrcVJ5VuYpwnwH122Q3UmU3IbGdl+kmHGnH8A9HKaJu0vOqnCA2lm4eWfOalFF5usBKrmqYI+8LPDo5eFfkLV4WN25uCYBQ+F6FwnVuDO3PClDbiDs9oll8NFeMPtv2m+PcJ6qq0XCA0PR+BwU4FQ8nk5a5PmJlnndWwFQydKbDaLLkC+GpEn/1JS2IoaMY7wTalYjwAIiEPcEYybVSFtKruSjyvB2/TvA//+ebVDuyijZVwBAG544TXJS2OiS19 oscorp-key,,
+paperst.transfer,Paper St Ltd,it@paperst.example,/Partners/Paper St/Inbound,Upload;List,SSH Key,ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAnc26jNJcMqQVeXpEu/3vuQcWdQWtpgTU8xXAqVX49i paperst-key,,Y
+paperst.transfer,Paper St Ltd,it@paperst.example,/Partners/Paper St/Outbound,Read;List,SSH Key,ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAnc26jNJcMqQVeXpEu/3vuQcWdQWtpgTU8xXAqVX49i paperst-key,,
+aperture.edi,Aperture Ltd,it@aperture.example,/Partners/Aperture/Inbound,Read;Write;List,SSH Key,ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDrUuRL0/T2+MZEyZWbPdxZGz/yxEMO9l6Y64UuHulIq aperture-key,,Y
+aperture.edi,Aperture Ltd,it@aperture.example,/Partners/Aperture/Outbound,Read;List,SSH Key,ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDrUuRL0/T2+MZEyZWbPdxZGz/yxEMO9l6Y64UuHulIq aperture-key,,
+monarch.batch,Monarch Ltd,it@monarch.example,/Partners/Monarch/Inbound,Read;Write;List,SSH Key,ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDJMhTKYFTtOE9vswmk2V6jhLfIjSQelOWuoD/Q1+SeUpfzOdfrgXcxFl3bUsgH8M8HSWKbL5MiTTiRm4JovuM34wODkzOWwrqRhJeAIVXaI+dpkhwPAKvxHWFkU1A16egWTr/wdXjbJ0R06ndX3GtZPo+VoDAOMsHKy3XGLIuYYrM1TO/V20VOOzGetxkN8qGYDeiYm/vDlmbECP9slde5uLhOvhHBFJ0dn/HZZ+ImDf2Nuh3VviN0nY54fBPcTEiKLC6pPYenWJqtl1dHcelOe79fMlQhAGBHP4hP1Y3rbjkus+r9+O6F2IfgyzFAw61umTH3aGLTPMg9pa2eveJP monarch-key,,Y
+monarch.batch,Monarch Ltd,it@monarch.example,/Partners/Monarch/Outbound,Download;List;Delete,SSH Key,ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDJMhTKYFTtOE9vswmk2V6jhLfIjSQelOWuoD/Q1+SeUpfzOdfrgXcxFl3bUsgH8M8HSWKbL5MiTTiRm4JovuM34wODkzOWwrqRhJeAIVXaI+dpkhwPAKvxHWFkU1A16egWTr/wdXjbJ0R06ndX3GtZPo+VoDAOMsHKy3XGLIuYYrM1TO/V20VOOzGetxkN8qGYDeiYm/vDlmbECP9slde5uLhOvhHBFJ0dn/HZZ+ImDf2Nuh3VviN0nY54fBPcTEiKLC6pPYenWJqtl1dHcelOe79fMlQhAGBHP4hP1Y3rbjkus+r9+O6F2IfgyzFAw61umTH3aGLTPMg9pa2eveJP monarch-key,,
+strickland.batch,Strickland Ltd,it@strickland.example,/Partners/Strickland/Inbound,Read;Write;List,SSH Key,ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCGl38y0QTr+Yw2L+p37v/EESsLsk4DT6cKCF36b2WRJl6YlijQmduVvuGFdJfPrrSMhcQ+ik25v6H4gc3iLny2dDN5JkfQs32Q4cxPXabsrnIZOyOF87JBHHoILpHF5Juw+KtndkwxIsDzhJOptOLZ1Up8W5Trnq4Bfx13tIErdAoFvmYWgMk0/T0XKsi2Sz7oxlp9ds9pFhqjpphjWNh6HMGwHNswmjgsO5SZQycQSk/fbtkV4JWpTidIhJGjs9/1LvzjVYlHR5kbTQropAmBfWoBlbe2RXB+wrTaFfQqByhRkkJRkjU0E9leGzyvJIeFueZAQFR62fjwMBGirOQH strickland-key,,Y
+strickland.batch,Strickland Ltd,it@strickland.example,/Partners/Strickland/Outbound,Download;List;Delete,SSH Key,ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCGl38y0QTr+Yw2L+p37v/EESsLsk4DT6cKCF36b2WRJl6YlijQmduVvuGFdJfPrrSMhcQ+ik25v6H4gc3iLny2dDN5JkfQs32Q4cxPXabsrnIZOyOF87JBHHoILpHF5Juw+KtndkwxIsDzhJOptOLZ1Up8W5Trnq4Bfx13tIErdAoFvmYWgMk0/T0XKsi2Sz7oxlp9ds9pFhqjpphjWNh6HMGwHNswmjgsO5SZQycQSk/fbtkV4JWpTidIhJGjs9/1LvzjVYlHR5kbTQropAmBfWoBlbe2RXB+wrTaFfQqByhRkkJRkjU0E9leGzyvJIeFueZAQFR62fjwMBGirOQH strickland-key,,
+rekall.ftp,Rekall Ltd,it@rekall.example,/Partners/Rekall/Inbound,Read;Write;List,SSH Key,ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCgVJkpFfeVsPc9hgyRJIzTP5ppdoWaldUoiREfphUzT4Uhocajrd0ErHkgBSZmhUwDrz8Dg81ATLv1kUmP4o1zA05OxrzeYmSXEIO3njNEph22OTAbiodrT2S4C2Wsh0LQj62Jo0xtfxrUIYwbB0sKCz7+Qva86p8a+uiZYlGc9j3B3NazFcz5D6F/vvuV3/m7GMCdGoH9zlMZz5hFu7JnsCckkEcQl4qfoA3/XyT9ypmGrYPFr8ZdQQsqe86EwvSnHVC5zPDOEvtCtyGDs9xR89Dv/xEYHfae2cjwaK4xzhTBr41gGBb6E8zRyyjpztxIWJhhFIazrzBFjqzDclKT rekall-key,,Y
+rekall.ftp,Rekall Ltd,it@rekall.example,/Partners/Rekall/Outbound,Download;List;Delete,SSH Key,ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCgVJkpFfeVsPc9hgyRJIzTP5ppdoWaldUoiREfphUzT4Uhocajrd0ErHkgBSZmhUwDrz8Dg81ATLv1kUmP4o1zA05OxrzeYmSXEIO3njNEph22OTAbiodrT2S4C2Wsh0LQj62Jo0xtfxrUIYwbB0sKCz7+Qva86p8a+uiZYlGc9j3B3NazFcz5D6F/vvuV3/m7GMCdGoH9zlMZz5hFu7JnsCckkEcQl4qfoA3/XyT9ypmGrYPFr8ZdQQsqe86EwvSnHVC5zPDOEvtCtyGDs9xR89Dv/xEYHfae2cjwaK4xzhTBr41gGBb6E8zRyyjpztxIWJhhFIazrzBFjqzDclKT rekall-key,,
+initech.sftp,Initech Ltd,it@initech.example,/Partners/Initech/Inbound,Upload;List,Both,,SHA256:S0qykhUljiQOUwlnvkoQxNiIjCmlBMsD0OH8Q+3Pv+w,Y
+initech.sftp,Initech Ltd,it@initech.example,/Partners/Initech/Outbound,Read;List,Both,,SHA256:S0qykhUljiQOUwlnvkoQxNiIjCmlBMsD0OH8Q+3Pv+w,
+acme.ftp,Acme Ltd,it@acme.example,/Partners/Acme/Inbound,Write;List,Both,,5c:36:28:cd:f5:22:99:db:20:c5:b0:4a:e3:a9:64:a8,Y
+acme.ftp,Acme Ltd,it@acme.example,/Partners/Acme/Outbound,Download;List;Delete,Both,,5c:36:28:cd:f5:22:99:db:20:c5:b0:4a:e3:a9:64:a8,
+lacuna.edi,Lacuna Ltd,it@lacuna.example,/Partners/Lacuna/Inbound,Upload;List,Both,,4b:cb:fe:13:1b:c8:28:2d:0b:fc:66:ad:30:b2:05:37,Y
+lacuna.edi,Lacuna Ltd,it@lacuna.example,/Partners/Lacuna/Outbound,Read;List,Both,,4b:cb:fe:13:1b:c8:28:2d:0b:fc:66:ad:30:b2:05:37,
+wernham.sftp,Wernham Ltd,it@wernham.example,/Partners/Wernham/Inbound,Read;Write;List,Both,,e9:72:b3:cd:5f:61:47:7b:fd:be:89:38:42:31:2d:c2,Y
+wernham.sftp,Wernham Ltd,it@wernham.example,/Partners/Wernham/Outbound,Download;List;Delete,Both,,e9:72:b3:cd:5f:61:47:7b:fd:be:89:38:42:31:2d:c2,
+wernham.sftp,Wernham Ltd,it@wernham.example,/Partners/Wernham/Archive,Read;List,Both,,e9:72:b3:cd:5f:61:47:7b:fd:be:89:38:42:31:2d:c2,
+wayne.sftp,Wayne Ltd,it@wayne.example,/Partners/Wayne/Inbound,Write;List,Both,,4e:00:ff:b9:2c:9b:35:69:e3:e1:29:d1:29:48:eb:ec,Y
+wayne.sftp,Wayne Ltd,it@wayne.example,/Partners/Wayne/Outbound,Read;List,Both,,4e:00:ff:b9:2c:9b:35:69:e3:e1:29:d1:29:48:eb:ec,
+wayne.sftp,Wayne Ltd,it@wayne.example,/Partners/Wayne/Archive,Read;List,Both,,4e:00:ff:b9:2c:9b:35:69:e3:e1:29:d1:29:48:eb:ec,
+wonka.sftp,Wonka Ltd,it@wonka.example,/Partners/Wonka/Inbound,Write;List,Both,,SHA256:tPR8+TIFzy03pqbhTbRhY07El1xVPBTKJVitn8Pw0jo,Y
+wonka.sftp,Wonka Ltd,it@wonka.example,/Partners/Wonka/Outbound,Download;List;Delete,Both,,SHA256:tPR8+TIFzy03pqbhTbRhY07El1xVPBTKJVitn8Pw0jo,
+soylent.transfer,Soylent Ltd,it@soylent.example,/Partners/Soylent/Inbound,Upload;List,Both,,SHA256:gHV79wYdnS+379sjLME/kUOq1UN2zVOVHUSqgg9ynWA,Y
+soylent.transfer,Soylent Ltd,it@soylent.example,/Partners/Soylent/Outbound,Download;List;Delete,Both,,SHA256:gHV79wYdnS+379sjLME/kUOq1UN2zVOVHUSqgg9ynWA,
+piedpiper.sftp,Pied Piper Ltd,it@piedpiper.example,/Partners/Pied Piper/Inbound,Read;Write;List,Password,,,Y
+piedpiper.sftp,Pied Piper Ltd,it@piedpiper.example,/Partners/Pied Piper/Outbound,Read;List,Password,,,
+gringotts.batch,Gringotts Ltd,it@gringotts.example,/Partners/Gringotts/Inbound,Upload;List,Password,,,Y
+gringotts.batch,Gringotts Ltd,it@gringotts.example,/Partners/Gringotts/Outbound,Read;List,Password,,,
+gringotts.batch,Gringotts Ltd,it@gringotts.example,/Partners/Gringotts/Archive,Read;List,Password,,,
+nakatomi.transfer,Nakatomi Ltd,it@nakatomi.example,/Partners/Nakatomi/Inbound,Upload;List,Password,,,Y
+nakatomi.transfer,Nakatomi Ltd,it@nakatomi.example,/Partners/Nakatomi/Outbound,Read;List,Password,,,
+globex.batch,Globex Ltd,it@globex.example,/Partners/Globex/Inbound,Upload;List,Password,,,Y
+globex.batch,Globex Ltd,it@globex.example,/Partners/Globex/Outbound,Read;List,Password,,,
+cyberdyne.transfer,Cyberdyne Ltd,it@cyberdyne.example,/Partners/Cyberdyne/Inbound,Read;Write;List,Password,,,Y
+cyberdyne.transfer,Cyberdyne Ltd,it@cyberdyne.example,/Partners/Cyberdyne/Outbound,Download;List;Delete,Password,,,
+svc.payroll.export,Payroll Export Service,sftp-admins@contoso.example,/Distribution/Payroll/Outbound,Read;Write;Delete;List,SSH Key,,SHA256:b/+xAVZ7GGyohe2P4aix2qTrOcO7/eWcmt6PGdoJydY,Y
+svc.bankfeed,Bank Feed Service,sftp-admins@contoso.example,/Distribution/Treasury/Inbound,Read;Write;Delete;List,SSH Key,,SHA256:IHO6p/Xcqm7mI0vAkpnOHg5Na2ZKsakUi7u8Mh0+1bY,Y
+svc.sap.int,SAP Integration,sftp-admins@contoso.example,/Distribution/Finance/Inbound,Read;Write;Delete;List,SSH Key,ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGFs5/C4NmjXUcvpw4f+Qsgrb/HojXgyB6SYrVT9ARTP svc-sap-int,,Y
+svc.hr.sync,HR Sync,sftp-admins@contoso.example,/Distribution/HR/Outbound,Read;Write;List,SSH Key,,SHA256:qAV5JYTwj/zmMfr0UUgwgJk3gkNp+m+w/yq6uuos2Lk,Y
+svc.archive,Archive Job,sftp-admins@contoso.example,/Archive,Admin,SSH Key,ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFgUMdK11Mb8hgQDqAGtATMdb6/f+Pp+grpdbQ/vWWEZ svc-archive,,Y
+svc.reporting,Reporting Job,sftp-admins@contoso.example,/Distribution/Finance/Outbound,Read;List,Password,,,Y
+svc.backup,Backup Job,sftp-admins@contoso.example,/Backup,Admin,SSH Key,,SHA256:R+zz7OrveC78cJL/ZcVzJN5HLJAyRZeJgtfxpG+72QU,Y
+svc.edi.gateway,EDI Gateway,sftp-admins@contoso.example,/EDI/Inbound,Read;Write;Delete;List,Both,,SHA256:ZE81uNKbAVY7dkRZXfWhHHdY6umbnZo3qKJ9HpEiHxw,Y
+svc.edi.out,EDI Outbound,sftp-admins@contoso.example,/EDI/Outbound,Read;Write;Delete;List,SSH Key,,SHA256:WeLHmHTPuc+MmFG7Bdg4YDgmcZ4Pi7IM86U//gFZ5zU,Y
+svc.procure,Procurement Feed,sftp-admins@contoso.example,/Distribution/Procurement/Inbound,Read;Write;List,SSH Key,ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGUNFDA3EKr7I1BG5MJ16UzcCDPrMdruKQv/TN2H834Y svc-procure,,Y
+svc.legal.docs,Legal Docs Sync,sftp-admins@contoso.example,/Distribution/Legal/Outbound,Read;Write;List,Password,,,Y
+svc.ops.monitor,Ops Monitor,sftp-admins@contoso.example,/Distribution/Operations/Outbound,Read;List,Password,,,Y
+svc.compliance,Compliance Extract,sftp-admins@contoso.example,/Distribution/Compliance/Outbound,Read;Write;Delete;List,SSH Key,,SHA256:TOTBCQKbObA+0kePYRw7Va8fO3LwIozmZNnxVVs9mlE,Y
+svc.treasury.out,Treasury Payments,sftp-admins@contoso.example,/Distribution/Treasury/Outbound,Read;Write;Delete;List,Both,,SHA256:Ad6ZjQvJZYC7YrsaOpuNRhJy/0VExC2ApQykZkf25IQ,Y
+auditor,Internal Audit,sftp-admins@contoso.example,/Distribution/Finance/Outbound,Read;List;Notify,Password,,,Y
+auditor,Internal Audit,sftp-admins@contoso.example,/Distribution/Payroll/Outbound,Read;List,Password,,,
+auditor,Internal Audit,sftp-admins@contoso.example,/Distribution/Treasury/Outbound,Read;List,Password,,,
+auditor,Internal Audit,sftp-admins@contoso.example,/Distribution/Compliance/Outbound,Read;List,Password,,,
