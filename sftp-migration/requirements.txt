@@ -1,0 +1,4 @@
+azure-identity>=1.15
+azure-mgmt-storage>=21.1
+azure-storage-file-datalake>=12.14
+azure-keyvault-secrets>=4.7   # only needed with --key-vault-url

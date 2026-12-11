@@ -1,0 +1,5 @@
+# Output files contain credentials - never commit them
+*output*.csv
+sftp_users_*.csv
+__pycache__/
+.pytest_cache/

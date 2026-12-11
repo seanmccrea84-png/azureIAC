@@ -1,0 +1,8 @@
+Username,FullName,Email,Folder,Permissions,AuthMethod,SSHPublicKey,SSHFingerprint,HomeFolder
+jsmith,John Smith,john.smith@example.com,/Home/jsmith,Read;Write;Delete;List,Password,,,Y
+jsmith,John Smith,john.smith@example.com,/Distribution/Finance/Outbound,Read;List,Password,,,
+acme.batch,Acme Batch,ops@acme.example,/Partners/Acme/Inbound,Write;List,SSH Key,,97:d7:93:3a:65:74:3c:e7:21:e2:f5:45:cc:1e:a1:3c,Y
+acme.batch,Acme Batch,ops@acme.example,/Partners/Acme/Outbound,Read;List;Delete,SSH Key,,97:d7:93:3a:65:74:3c:e7:21:e2:f5:45:cc:1e:a1:3c,
+globex_sftp,Globex,it@globex.example,/Partners/Globex,Admin,Both,,SHA256:Ms6L6XMkHpFX/TPuJKaxUd1Gyo7+195t3uEzRd+vBLY,Y
+initech,Initech,ops@initech.example,/Partners/Initech/Drop,Upload;Download;List,SSH Key,"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJqZ5RTjujJ9h/RsF10fQuX6wnhWlDl6NOmDjzLillBi initech-ops",,Y
+auditor,Audit Team,audit@example.com,/Distribution/Finance/Outbound,Read;List;Notify,,,,Y
